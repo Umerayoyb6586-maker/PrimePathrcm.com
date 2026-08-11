@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PrimePath RCM | Medical Billing &amp; Revenue Cycle Management</title>
+<meta name="description" content="PrimePath RCM delivers precise, transparent medical billing for healthcare practices — flat 2.99% billing, based in Miami, Florida.">
+<link rel="icon" type="image/png" href="assets/logo-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Progress path (signature element) ===== -->
+<div class="claim-path" aria-hidden="true"><div class="claim-path__fill" id="claimPathFill"></div></div>
+
+<!-- ===== Header ===== -->
+<header class="site-header" id="siteHeader">
+  <div class="wrap header__inner">
+    <a href="#top" class="brand">
+      <span class="brand__mark">
+        <img src="assets/logo-icon.png" alt="PrimePath RCM logo" class="brand__logo"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <span class="brand__logo-fallback" aria-hidden="true">PP</span>
+      </span>
+      <span class="brand__word">PRIME<em>PATH</em> <small>RCM</small></span>
+    </a>
+    <nav class="nav" id="mainNav">
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#platform">Platform</a>
+      <a href="#why-us">Why Us</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="nav__cta" data-open-demo>Schedule a Demo <span class="nav__cta-arrow">&rarr;</span></a>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero__bg" aria-hidden="true">
+      <canvas id="heroNetwork" class="hero__network"></canvas>
+      <div class="hero__glow hero__glow--a"></div>
+      <div class="hero__glow hero__glow--b"></div>
+      <div class="hero__vignette"></div>
+    </div>
+
+    <div class="wrap hero__inner">
+      <p class="eyebrow eyebrow--light">Medical Billing &amp; Revenue Cycle Management — Miami, FL</p>
+      <h1 class="hero__title hero__title--dark">
+        Complete Revenue Cycle<br>
+        Management <span class="hero__title-accent">@2.99%</span>
+      </h1>
+      <p class="hero__services">
+        <span>Medical Billing</span><span class="hero__services-dot">&bull;</span><span>Credentialing</span><span class="hero__services-dot">&bull;</span><span>Coding</span>
+      </p>
+      <p class="hero__lede hero__lede--dark">
+        PrimePath RCM turns tangled claims, denials, and delayed reimbursements into a clean,
+        trackable route from patient visit to payment posted — so your practice gets paid for
+        the care it already gave.
+      </p>
+      <div class="hero__actions">
+        <a href="#contact" class="btn btn--primary" data-open-demo>Schedule a Demo &rarr;</a>
+        <a href="#services" class="btn btn--outline-light">See Our Rate — 2.99%</a>
+      </div>
+      <div class="hero__stats hero__stats--dark">
+        <div class="stat"><span class="stat__num stat__num--light">2.99<small>%</small></span><span class="stat__label stat__label--light">Flat billing rate</span></div>
+        <div class="stat"><span class="stat__num stat__num--light">24/7</span><span class="stat__label stat__label--light">Claims monitoring</span></div>
+        <div class="stat"><span class="stat__num stat__num--light">MIA</span><span class="stat__label stat__label--light">Miami, Florida HQ</span></div>
+      </div>
+    </div>
+
+    <a href="#trust" class="hero__scroll-cue" aria-label="Scroll to learn more">
+      <span class="hero__scroll-cue-dot"></span>
+    </a>
+  </section>
+
+  <!-- ===== TRUST STRIP ===== -->
+  <section class="trust-strip" id="trust">
+    <div class="wrap trust-strip__inner">
+      <div class="trust-strip__item">
+        <span class="trust-strip__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 12.2l2 2 4-4.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span>HIPAA-Compliant Handling</span>
+      </div>
+      <div class="trust-strip__item">
+        <span class="trust-strip__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M4 20c0-3.6 3.6-6.4 8-6.4s8 2.8 8 6.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M15.5 6.5l1.3 1.3 2.2-2.4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span>Certified Coding Specialists</span>
+      </div>
+      <div class="trust-strip__item">
+        <span class="trust-strip__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M3 9h18M8 13h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </span>
+        <span>Works With Your Existing EHR/PM</span>
+      </div>
+      <div class="trust-strip__item">
+        <span class="trust-strip__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 17l4-8 4 5 3-4 5 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span>No Long-Term Contracts</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section about section-texture-light" id="about">
+    <div class="bg-blob bg-blob--gold about__glow-a" aria-hidden="true"></div>
+    <div class="bg-blob bg-blob--navy about__glow-b" aria-hidden="true"></div>
+    <div class="depth-icon depth-icon--about" aria-hidden="true">
+      <svg viewBox="0 0 60 60"><rect x="10" y="8" width="34" height="44" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M18 20h18M18 28h18M18 36h11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="44" cy="46" r="10" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><path d="M40 46l3 3 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+    <div class="wrap about__inner">
+      <div class="section-head">
+        <p class="eyebrow eyebrow--dark">01 — About PrimePath RCM</p>
+        <h2>Built for the practices that don't have time to chase their own money.</h2>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__purpose">
+          <h3>Our Purpose</h3>
+          <p>
+            Healthcare providers exist to treat patients — not to spend their evenings decoding
+            payer rejection codes. PrimePath RCM exists to close that gap. Our purpose is simple:
+            take full ownership of the billing cycle — from eligibility checks and clean claim
+            submission through denial management and payment posting — so every dollar a practice
+            earns actually reaches its account, on time and in full.
+          </p>
+          <p>
+            We were founded on a frustration shared by nearly every independent clinic, specialty
+            practice, and solo provider we've spoken with: billing errors and slow reimbursements
+            quietly bleed revenue that never gets noticed until it's a real problem. PrimePath RCM
+            was built to be the fix — a dedicated, accountable billing partner that treats a
+            client's cash flow with the same urgency as its own.
+          </p>
+        </div>
+
+        <div class="about__intro">
+          <h3>Introduction</h3>
+          <p>
+            PrimePath RCM is a Miami, Florida–based medical billing and revenue cycle management
+            company serving physicians, clinics, and specialty healthcare providers across the
+            United States. We combine certified billing expertise, payer-specific claim
+            scrubbing, and transparent reporting into one straightforward service — with no
+            hidden fees and no long-term lock-in.
+          </p>
+          <p>
+            From patient intake to final reimbursement, our team manages the entire revenue
+            cycle: insurance verification, coding accuracy review, claims submission, rejection
+            and denial follow-up, patient statements, and monthly financial reporting. Practices
+            that work with us typically see faster turnaround on claims, fewer denials, and a
+            clearer picture of exactly where their revenue stands at any moment.
+          </p>
+        </div>
+      </div>
+
+      <div class="about__facts">
+        <div class="about-fact">
+          <span class="about-fact__num">15+</span>
+          <span class="about-fact__label">Specialties served, from primary care to behavioral health</span>
+        </div>
+        <div class="about-fact">
+          <span class="about-fact__num">24hr</span>
+          <span class="about-fact__label">Typical turnaround from encounter to clean claim submission</span>
+        </div>
+        <div class="about-fact">
+          <span class="about-fact__num">100%</span>
+          <span class="about-fact__label">Of denials reviewed and worked — none written off by default</span>
+        </div>
+        <div class="about-fact">
+          <span class="about-fact__num">1:1</span>
+          <span class="about-fact__label">Dedicated account manager per practice, not a shared queue</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== MISSION / OFFERING (Services) ===== -->
+  <section class="section mission section-texture-dark" id="services">
+    <div class="depth-icon depth-icon--mission" aria-hidden="true">
+      <svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="22" fill="none" stroke="currentColor" stroke-width="2"/><path d="M30 18v24M24 23c0-2.8 2.7-5 6-5s6 2.2 6 5c0 6-12 4-12 10 0 2.8 2.7 5 6 5s6-2.2 6-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </div>
+    <div class="wrap">
+      <div class="section-head section-head--center">
+        <p class="eyebrow eyebrow--light">02 — Services &amp; Pricing</p>
+        <h2>Medical billing at a flat 2.99% — nothing hidden, nothing extra.</h2>
+      </div>
+
+      <div class="mission__content">
+        <p class="mission__lede">
+          Our mission is to give every healthcare provider we work with full financial clarity
+          and stronger cash flow, without adding a single hour to their administrative burden.
+          We believe billing pricing should be as transparent as the claims we submit — which is
+          why PrimePath RCM offers complete medical billing services for a flat
+          <strong>2.99% of monthly collections</strong>, with no setup fees, no software
+          licensing charges, and no surprise add-ons buried in the fine print.
+        </p>
+        <p>
+          That single rate covers the full revenue cycle: real-time insurance eligibility
+          verification, accurate CPT/ICD-10 coding review, clean-claim submission within 24
+          hours of encounter, proactive denial and rejection management, patient billing and
+          statement support, monthly reconciliation, and a dedicated account manager who
+          reports directly to your practice. We only succeed when your collections grow — so
+          our incentives are permanently aligned with yours.
+        </p>
+
+        <div class="mission__grid">
+          <div class="offer-card">
+            <span class="offer-card__num">01</span>
+            <h3>Claims &amp; Coding</h3>
+            <p>Eligibility checks, accurate coding review, and clean claims submitted within 24 hours.</p>
+          </div>
+          <div class="offer-card">
+            <span class="offer-card__num">02</span>
+            <h3>Denial Management</h3>
+            <p>Rejections and denials tracked, appealed, and resolved before they become lost revenue.</p>
+          </div>
+          <div class="offer-card">
+            <span class="offer-card__num">03</span>
+            <h3>Patient Billing</h3>
+            <p>Clear statements and responsive support that keep patients informed, not frustrated.</p>
+          </div>
+          <div class="offer-card">
+            <span class="offer-card__num">04</span>
+            <h3>Reporting</h3>
+            <p>Monthly reconciliation and a dedicated account manager so you always know your numbers.</p>
+          </div>
+        </div>
+
+        <div class="rate-badge">
+          <span class="rate-badge__figure">2.99<small>%</small></span>
+          <span class="rate-badge__text">Flat billing rate.<br>No hidden fees. No setup cost.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESS ===== -->
+  <section class="section process section-texture-light" id="process">
+    <div class="bg-blob bg-blob--gold process__glow-a" aria-hidden="true"></div>
+    <div class="depth-icon depth-icon--process" aria-hidden="true">
+      <svg viewBox="0 0 60 60"><path d="M8 30h8M44 30h8M20 30a10 10 0 1 1 20 0 10 10 0 0 1-20 0z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M27 26l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow eyebrow--dark">03 — How It Works</p>
+        <h2>From patient visit to posted payment — one repeatable process.</h2>
+        <p class="process__sub">
+          No black box. Every claim moves through the same six checkpoints, so you always know
+          exactly where your revenue stands and what happens next.
+        </p>
+      </div>
+
+      <div class="process__steps">
+        <div class="process-step">
+          <span class="process-step__num">01</span>
+          <div class="process-step__body">
+            <h3>Eligibility &amp; Benefits Verification</h3>
+            <p>Coverage is checked in real time before or at the time of visit, so co-pays, deductibles, and authorization requirements are known upfront — not discovered after a denial.</p>
+          </div>
+        </div>
+        <div class="process-step">
+          <span class="process-step__num">02</span>
+          <div class="process-step__body">
+            <h3>Charge Entry &amp; Coding Review</h3>
+            <p>Certified coders review every encounter for CPT/ICD-10 accuracy and payer-specific requirements before a single claim leaves the building.</p>
+          </div>
+        </div>
+        <div class="process-step">
+          <span class="process-step__num">03</span>
+          <div class="process-step__body">
+            <h3>Clean Claim Submission</h3>
+            <p>Claims are scrubbed against payer edit rules and submitted electronically — typically within 24 hours of the encounter being closed out.</p>
+          </div>
+        </div>
+        <div class="process-step">
+          <span class="process-step__num">04</span>
+          <div class="process-step__body">
+            <h3>Denial &amp; Rejection Management</h3>
+            <p>Every denial is root-caused and worked — corrected, appealed, or escalated — instead of quietly resubmitted and hoped for.</p>
+          </div>
+        </div>
+        <div class="process-step">
+          <span class="process-step__num">05</span>
+          <div class="process-step__body">
+            <h3>Payment Posting &amp; Reconciliation</h3>
+            <p>Remittances are posted, patient balances are identified, and collections are reconciled against what was actually billed.</p>
+          </div>
+        </div>
+        <div class="process-step">
+          <span class="process-step__num">06</span>
+          <div class="process-step__body">
+            <h3>Reporting &amp; Account Review</h3>
+            <p>Your dedicated account manager walks through collection rate, days in A/R, and denial trends with you every month — not just at renewal time.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PLATFORM ===== -->
+  <section class="section platform" id="platform">
+    <div class="platform__bg" aria-hidden="true"></div>
+    <div class="bg-blob bg-blob--gold platform__glow-a" aria-hidden="true"></div>
+    <div class="bg-blob bg-blob--navy platform__glow-b" aria-hidden="true"></div>
+    <div class="depth-icon depth-icon--platform" aria-hidden="true">
+      <svg viewBox="0 0 60 60"><rect x="8" y="10" width="44" height="30" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 48h20M30 40v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M14 32l8-10 6 6 10-12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+    <div class="wrap platform__inner">
+      <div class="section-head">
+        <p class="eyebrow eyebrow--light">04 — Our Platform</p>
+        <h2>Full visibility into every claim, every dollar, every month.</h2>
+        <p class="platform__sub">
+          PrimePath RCM plugs into the systems you already run — no rip-and-replace, no
+          duplicate data entry, no learning a whole new EHR just to see how your billing is doing.
+        </p>
+      </div>
+
+      <div class="platform__software">
+        <div class="platform__software-head">
+          <span class="platform__software-kicker">Technology compatibility</span>
+          <h3>Built around the systems your practice already uses.</h3>
+          <p>We work with leading EHR, EMR and practice-management platforms so your billing workflow can stay connected without unnecessary system changes.</p>
+        </div>
+        <div class="platform__software-list" aria-label="Supported healthcare software platforms">
+          <span class="software-chip"><b>AdvancedMD</b><small>EHR / PM</small></span>
+          <span class="software-chip"><b>Tebra</b><small>EHR / PM</small></span>
+          <span class="software-chip"><b>ModMed</b><small>EHR / PM</small></span>
+          <span class="software-chip"><b>eClinicalWorks</b><small>EHR</small></span>
+          <span class="software-chip"><b>NextGen Healthcare</b><small>EHR / PM</small></span>
+          <span class="software-chip"><b>athenahealth</b><small>EHR / PM</small></span>
+          <span class="software-chip"><b>DrChrono</b><small>EHR / PM</small></span>
+          <span class="software-chip"><b>Practice Fusion</b><small>EHR</small></span>
+          <span class="software-chip"><b>Kareo</b><small>PM / Billing</small></span>
+          <span class="software-chip"><b>WebPT</b><small>Practice Management</small></span>
+        </div>
+        <p class="platform__software-note">Platform availability and workflow integrations can vary by practice setup and account configuration.</p>
+      </div>
+
+      <div class="platform__grid">
+        <div class="platform__features">
+          <div class="platform-feature">
+            <span class="platform-feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M3 9h18M8 13h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </span>
+            <div>
+              <h3>Works with your existing EHR/PM</h3>
+              <p>Compatible with most major EHR and practice-management systems — no migration required to get started.</p>
+            </div>
+          </div>
+          <div class="platform-feature">
+            <span class="platform-feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v5l3.2 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <h3>Real-time claim status</h3>
+              <p>See exactly where every claim sits — submitted, in review, denied, or paid — instead of waiting on a monthly summary.</p>
+            </div>
+          </div>
+          <div class="platform-feature">
+            <span class="platform-feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <h3>HIPAA-compliant handling</h3>
+              <p>Patient data is transmitted and stored under strict access controls and encryption at every step of the billing cycle.</p>
+            </div>
+          </div>
+          <div class="platform-feature">
+            <span class="platform-feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 19V9M11 19V5M18 19v-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <div>
+              <h3>Monthly analytics reporting</h3>
+              <p>Collections, denial trends, and days-in-A/R laid out clearly — reviewed with your account manager, not buried in a PDF.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="platform__mock" aria-hidden="true">
+          <div class="platform-mock__header">
+            <span class="platform-mock__dot"></span>
+            <span class="platform-mock__dot"></span>
+            <span class="platform-mock__dot"></span>
+            <span class="platform-mock__title">Live Claim Status</span>
+          </div>
+          <div class="platform-mock__row">
+            <span>Encounter #10492 — J. Alvarez</span>
+            <span class="platform-mock__pill platform-mock__pill--paid">Paid</span>
+          </div>
+          <div class="platform-mock__row">
+            <span>Encounter #10493 — R. Chen</span>
+            <span class="platform-mock__pill platform-mock__pill--review">In Review</span>
+          </div>
+          <div class="platform-mock__row">
+            <span>Encounter #10494 — M. Patel</span>
+            <span class="platform-mock__pill platform-mock__pill--submitted">Submitted</span>
+          </div>
+          <div class="platform-mock__row">
+            <span>Encounter #10495 — S. Brooks</span>
+            <span class="platform-mock__pill platform-mock__pill--paid">Paid</span>
+          </div>
+          <div class="platform-mock__foot">
+            <span>Collection rate</span>
+            <span class="platform-mock__foot-val">97.4%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY US ===== -->
+  <section class="section whyus section-texture-light" id="why-us">
+    <div class="bg-blob bg-blob--navy whyus__glow-a" aria-hidden="true"></div>
+    <div class="depth-icon depth-icon--whyus" aria-hidden="true">
+      <svg viewBox="0 0 60 60"><path d="M30 6l6 12 13 2-9.5 9 2 13L30 36l-11.5 6 2-13L11 20l13-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+    </div>
+    <div class="wrap">
+      <div class="section-head section-head--center">
+        <p class="eyebrow eyebrow--dark">05 — Why PrimePath RCM</p>
+        <h2>The difference shows up in your collections, not just our pitch.</h2>
+      </div>
+
+      <div class="whyus__table">
+        <div class="whyus__row whyus__row--head">
+          <div class="whyus__cell whyus__cell--label"></div>
+          <div class="whyus__cell">Typical Billing Company</div>
+          <div class="whyus__cell whyus__cell--highlight">PrimePath RCM</div>
+        </div>
+        <div class="whyus__row">
+          <div class="whyus__cell whyus__cell--label">Pricing structure</div>
+          <div class="whyus__cell whyus__cell--muted">Tiered, opaque add-on fees</div>
+          <div class="whyus__cell whyus__cell--highlight">Flat 2.99%, nothing hidden</div>
+        </div>
+        <div class="whyus__row">
+          <div class="whyus__cell whyus__cell--label">Denial handling</div>
+          <div class="whyus__cell whyus__cell--muted">Resubmitted and hoped for</div>
+          <div class="whyus__cell whyus__cell--highlight">Root-caused and appealed</div>
+        </div>
+        <div class="whyus__row">
+          <div class="whyus__cell whyus__cell--label">Support access</div>
+          <div class="whyus__cell whyus__cell--muted">Ticket queue, slow response</div>
+          <div class="whyus__cell whyus__cell--highlight">Direct account manager</div>
+        </div>
+        <div class="whyus__row">
+          <div class="whyus__cell whyus__cell--label">Contract terms</div>
+          <div class="whyus__cell whyus__cell--muted">12+ month lock-in</div>
+          <div class="whyus__cell whyus__cell--highlight">No long-term contract</div>
+        </div>
+        <div class="whyus__row">
+          <div class="whyus__cell whyus__cell--label">Reporting</div>
+          <div class="whyus__cell whyus__cell--muted">Quarterly, on request only</div>
+          <div class="whyus__cell whyus__cell--highlight">Monthly, detailed, reviewed together</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LEADERSHIP ===== -->
+  <section class="section founder" id="leadership">
+    <div class="depth-icon depth-icon--founder" aria-hidden="true">
+      <svg viewBox="0 0 60 60"><path d="M30 6l20 9v13c0 13-8.6 21-20 26C18.6 49 10 41 10 28V15l20-9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M22 30l6 6 12-13" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+    <div class="wrap founder__inner">
+      <div class="founder__photo-wrap" id="founderPhotoWrap">
+        <img src="assets/founder.png" alt="Portrait of the Founder and CEO of PrimePath RCM" class="founder__photo"
+             loading="eager" fetchpriority="high" decoding="async"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="founder__photo-fallback" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M4 20c0-3.6 3.6-6.4 8-6.4s8 2.8 8 6.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+          <span>Founder photo not yet added<br>Add a real image file at <code>assets/founder.png</code></span>
+        </div>
+        <div class="founder__photo-frame" aria-hidden="true"></div>
+      </div>
+      <div class="founder__content">
+        <p class="eyebrow eyebrow--dark">06 — Leadership</p>
+        <h2>A billing company led by someone who answers the phone.</h2>
+        <p>
+          PrimePath RCM was founded on the belief that healthcare providers deserve a billing
+          partner who is reachable, accountable, and genuinely invested in their financial
+          health — not a call center reading from a script. Every account is treated as a
+          direct relationship, not a ticket number.
+        </p>
+        <p>
+          Before founding PrimePath RCM, our team saw the same pattern across independent
+          practices: billing handled as an afterthought, denials left unworked, and providers
+          finding out about revenue problems months too late. PrimePath RCM was built to put
+          billing back at the center of a practice's financial health — proactive, transparent,
+          and personally accountable.
+        </p>
+        <div class="founder__signature">
+          <span class="founder__name">Umer Ayoub</span>
+          <span class="founder__title">Founder &amp; Chief Executive Officer, PrimePath RCM</span>
+          <div class="social-links social-links--founder">
+            <a href="https://www.linkedin.com/in/umer-ayoub-14b44b418" target="_blank" rel="noopener noreferrer" class="social-links__item" aria-label="Umer Ayoub on LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.94 8.5H3.56V20.5H6.94V8.5Z" fill="currentColor"/><path d="M5.25 7.02C6.35 7.02 7.25 6.12 7.25 5.02C7.25 3.92 6.35 3.02 5.25 3.02C4.15 3.02 3.25 3.92 3.25 5.02C3.25 6.12 4.15 7.02 5.25 7.02Z" fill="currentColor"/><path d="M20.5 20.5H17.13V14.64C17.13 13.23 17.1 11.42 15.16 11.42C13.19 11.42 12.89 12.95 12.89 14.54V20.5H9.51V8.5H12.75V10.01H12.8C13.25 9.16 14.35 8.26 15.99 8.26C19.41 8.26 20.5 10.48 20.5 13.83V20.5Z" fill="currentColor"/></svg>
+            </a>
+            <a href="https://www.facebook.com/umer.raja.37819959" target="_blank" rel="noopener noreferrer" class="social-links__item" aria-label="Umer Ayoub on Facebook">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 8.5H17V5.14C16.34 5.07 15.31 5 14.09 5C11.53 5 9.79 6.6 9.79 9.5V12H7V15.5H9.79V22H13.29V15.5H16.02L16.46 12H13.29V9.83C13.29 8.9 13.54 8.5 15 8.5Z" fill="currentColor"/></svg>
+            </a>
+            <a href="https://www.instagram.com/_rajaumer04_" target="_blank" rel="noopener noreferrer" class="social-links__item" aria-label="Umer Ayoub on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.15" fill="currentColor"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section contact" id="contact">
+    <div class="depth-icon depth-icon--contact" aria-hidden="true">
+      <svg viewBox="0 0 60 60"><path d="M12 16c0-2.2 1.8-4 4-4h4l4 9-4 3c1.8 5 5 8.2 10 10l3-4 9 4v4c0 2.2-1.8 4-4 4C21.5 42 12 32.5 12 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+    </div>
+    <div class="wrap contact__inner">
+      <div class="section-head">
+        <p class="eyebrow eyebrow--dark">07 — Contact Us</p>
+        <h2>Let's put your revenue cycle back on a straight path.</h2>
+        <p class="contact__sub">Reach out for a free billing review — most practices hear back the same business day.</p>
+      </div>
+
+      <div class="contact__grid">
+        <a class="contact__card contact__card--whatsapp" href="https://wa.me/923460549420" target="_blank" rel="noopener noreferrer">
+          <span class="contact__card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M17.47 14.38c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.24-.46-2.37-1.46-.87-.78-1.47-1.74-1.64-2.04-.17-.3-.02-.46.13-.61.13-.13.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35z" fill="currentColor"/><path d="M12.02 2C6.5 2 2 6.48 2 12c0 1.85.5 3.58 1.36 5.07L2 22l5.08-1.33A9.96 9.96 0 0 0 12.02 22C17.53 22 22 17.52 22 12S17.53 2 12.02 2zm0 18.1c-1.65 0-3.19-.46-4.5-1.26l-.32-.19-3.02.79.81-2.94-.21-.3A8.09 8.09 0 0 1 3.92 12c0-4.47 3.64-8.1 8.1-8.1 4.47 0 8.1 3.63 8.1 8.1 0 4.47-3.63 8.1-8.1 8.1z" fill="currentColor"/></svg>
+          </span>
+          <span class="contact__label">WhatsApp</span>
+          <span class="contact__value">Message Us</span>
+        </a>
+        <a class="contact__card" href="tel:+923460549420">
+          <span class="contact__label">Call</span>
+          <span class="contact__value">+92 346 0549420</span>
+        </a>
+        <a class="contact__card" href="mailto:umerayoub586@gmail.com">
+          <span class="contact__label">Email</span>
+          <span class="contact__value contact__value--email">umerayoub586@gmail.com</span>
+        </a>
+        <div class="contact__card contact__card--address">
+          <span class="contact__label">Office</span>
+          <span class="contact__value">Miami, Florida, USA</span>
+        </div>
+        <div class="contact__card contact__card--hours">
+          <span class="contact__label">Hours</span>
+          <span class="contact__value">Mon–Fri, 9AM–6PM EST</span>
+        </div>
+        <button type="button" class="contact__card contact__card--cta" data-open-demo>
+          <span class="contact__label">Prefer a walkthrough?</span>
+          <span class="contact__value">Schedule a Demo &rarr;</span>
+        </button>
+      </div>
+
+      <div class="contact__socials">
+        <span class="contact__socials-label">Follow PrimePath RCM</span>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/umer-ayoub-14b44b418" target="_blank" rel="noopener noreferrer" class="social-links__item" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.94 8.5H3.56V20.5H6.94V8.5Z" fill="currentColor"/><path d="M5.25 7.02C6.35 7.02 7.25 6.12 7.25 5.02C7.25 3.92 6.35 3.02 5.25 3.02C4.15 3.02 3.25 3.92 3.25 5.02C3.25 6.12 4.15 7.02 5.25 7.02Z" fill="currentColor"/><path d="M20.5 20.5H17.13V14.64C17.13 13.23 17.1 11.42 15.16 11.42C13.19 11.42 12.89 12.95 12.89 14.54V20.5H9.51V8.5H12.75V10.01H12.8C13.25 9.16 14.35 8.26 15.99 8.26C19.41 8.26 20.5 10.48 20.5 13.83V20.5Z" fill="currentColor"/></svg>
+          </a>
+          <a href="https://www.facebook.com/umer.raja.37819959" target="_blank" rel="noopener noreferrer" class="social-links__item" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 8.5H17V5.14C16.34 5.07 15.31 5 14.09 5C11.53 5 9.79 6.6 9.79 9.5V12H7V15.5H9.79V22H13.29V15.5H16.02L16.46 12H13.29V9.83C13.29 8.9 13.54 8.5 15 8.5Z" fill="currentColor"/></svg>
+          </a>
+          <a href="https://www.instagram.com/_rajaumer04_" target="_blank" rel="noopener noreferrer" class="social-links__item" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.15" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="wrap footer__inner">
+    <div class="footer__brand">
+      <span class="footer__mark">
+        <img src="assets/logo-icon.png" alt="PrimePath RCM logo" class="footer__logo"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <span class="footer__logo-fallback" aria-hidden="true">PP</span>
+      </span>
+      <span>PRIME<em>PATH</em> RCM</span>
+    </div>
+    <p class="footer__tag">Medical Billing &amp; Revenue Cycle Management — Miami, Florida</p>
+    <div class="social-links social-links--footer">
+      <a href="https://www.linkedin.com/in/umer-ayoub-14b44b418" target="_blank" rel="noopener noreferrer" class="social-links__item" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.94 8.5H3.56V20.5H6.94V8.5Z" fill="currentColor"/><path d="M5.25 7.02C6.35 7.02 7.25 6.12 7.25 5.02C7.25 3.92 6.35 3.02 5.25 3.02C4.15 3.02 3.25 3.92 3.25 5.02C3.25 6.12 4.15 7.02 5.25 7.02Z" fill="currentColor"/><path d="M20.5 20.5H17.13V14.64C17.13 13.23 17.1 11.42 15.16 11.42C13.19 11.42 12.89 12.95 12.89 14.54V20.5H9.51V8.5H12.75V10.01H12.8C13.25 9.16 14.35 8.26 15.99 8.26C19.41 8.26 20.5 10.48 20.5 13.83V20.5Z" fill="currentColor"/></svg>
+      </a>
+      <a href="https://www.facebook.com/umer.raja.37819959" target="_blank" rel="noopener noreferrer" class="social-links__item" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 8.5H17V5.14C16.34 5.07 15.31 5 14.09 5C11.53 5 9.79 6.6 9.79 9.5V12H7V15.5H9.79V22H13.29V15.5H16.02L16.46 12H13.29V9.83C13.29 8.9 13.54 8.5 15 8.5Z" fill="currentColor"/></svg>
+      </a>
+      <a href="https://www.instagram.com/_rajaumer04_" target="_blank" rel="noopener noreferrer" class="social-links__item" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.15" fill="currentColor"/></svg>
+      </a>
+    </div>
+    <p class="footer__copy">&copy; <span id="year"></span> PrimePath RCM. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ===== Floating contact bubble ===== -->
+<a href="https://wa.me/923460549420" target="_blank" rel="noopener noreferrer" class="float-cta float-cta--whatsapp" aria-label="Message PrimePath RCM on WhatsApp">
+  <span class="float-cta__ring"></span>
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <path d="M17.47 14.38c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.24-.46-2.37-1.46-.87-.78-1.47-1.74-1.64-2.04-.17-.3-.02-.46.13-.61.13-.13.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35z" fill="currentColor"/>
+    <path d="M12.02 2C6.5 2 2 6.48 2 12c0 1.85.5 3.58 1.36 5.07L2 22l5.08-1.33A9.96 9.96 0 0 0 12.02 22C17.53 22 22 17.52 22 12S17.53 2 12.02 2zm0 18.1c-1.65 0-3.19-.46-4.5-1.26l-.32-.19-3.02.79.81-2.94-.21-.3A8.09 8.09 0 0 1 3.92 12c0-4.47 3.64-8.1 8.1-8.1 4.47 0 8.1 3.63 8.1 8.1 0 4.47-3.63 8.1-8.1 8.1z" fill="currentColor"/>
+  </svg>
+</a>
+
+<!-- ===== Schedule a Demo — modal ===== -->
+<div class="demo-modal" id="demoModal" aria-hidden="true">
+  <div class="demo-modal__backdrop" data-close-demo></div>
+  <div class="demo-modal__panel" role="dialog" aria-modal="true" aria-labelledby="demoModalTitle">
+    <button type="button" class="demo-modal__close" data-close-demo aria-label="Close">&times;</button>
+
+    <!-- Request form -->
+    <div class="demo-modal__view" id="demoFormView">
+      <p class="eyebrow eyebrow--dark">Schedule a Demo</p>
+      <h3 id="demoModalTitle">See PrimePath RCM working on your own claims.</h3>
+      <p class="demo-modal__sub">Tell us a bit about your practice and we'll reach out the same business day to set up a time.</p>
+
+      <form id="demoForm" class="demo-form" action="https://formsubmit.co/ajax/umerayoub586@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New Demo Request — PrimePath RCM website">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <div class="demo-form__row">
+          <label>
+            <span>Full Name<em>*</em></span>
+            <input type="text" name="name" required autocomplete="name">
+          </label>
+          <label>
+            <span>Practice / Clinic Name<em>*</em></span>
+            <input type="text" name="practice" required autocomplete="organization">
+          </label>
+        </div>
+        <div class="demo-form__row">
+          <label>
+            <span>Email<em>*</em></span>
+            <input type="email" name="email" required autocomplete="email">
+          </label>
+          <label>
+            <span>Phone</span>
+            <input type="tel" name="phone" autocomplete="tel">
+          </label>
+        </div>
+        <div class="demo-form__row">
+          <label>
+            <span>Specialty</span>
+            <input type="text" name="specialty" placeholder="e.g. Family Medicine, Dermatology">
+          </label>
+          <label>
+            <span>Preferred Date/Time</span>
+            <input type="text" name="preferred_time" placeholder="e.g. Tue afternoon">
+          </label>
+        </div>
+        <label class="demo-form__full">
+          <span>Anything we should know?</span>
+          <textarea name="message" rows="3" placeholder="Current billing pain points, claim volume, EHR/PM system..."></textarea>
+        </label>
+
+        <button type="submit" class="btn btn--primary demo-form__submit">
+          <span class="demo-form__submit-label">Request Demo &rarr;</span>
+        </button>
+        <p class="demo-form__note">We'll never share your information. By submitting, you agree to be contacted about your request.</p>
+        <p class="demo-form__error" id="demoFormError" role="alert"></p>
+      </form>
+    </div>
+
+    <!-- Success state -->
+    <div class="demo-modal__view demo-modal__view--success" id="demoSuccessView" hidden>
+      <div class="demo-modal__success-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" stroke="currentColor" stroke-width="1.6"/><path d="M7.5 12.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h3>Request received.</h3>
+      <p>Thanks — your demo request has been sent to our team. Expect a call or email the same business day to lock in a time.</p>
+      <button type="button" class="btn btn--ghost" data-close-demo>Close</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
